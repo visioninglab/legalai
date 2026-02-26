@@ -14,7 +14,7 @@
     <h2>{{ sec_title }}</h2><span class="section-toggle"><i data-lucide="chevron-down" style="width:18px;height:18px;"></i></span>
   </div>
   <div class="section-body">
-    {% if s.type == "hazards" %}
+    {% if s.type == "arguments" %}
       {% include hazard-cards.html section=s %}
     {% elsif s.type == "principles" %}
       {% include principles-assessment.html section=s %}

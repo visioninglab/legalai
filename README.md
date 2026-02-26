@@ -1,83 +1,72 @@
-# DIR Case Study Wiki
+# UK Legal Case Study Wiki
 
-A reference resource for studying how critical infrastructure systems around the world are designed, built, and governed to achieve resilience.
+A reference resource for studying landmark UK legal cases, analysed against core legal principles.
 
 ## Overview
 
-The DIR (Designing Infrastructure for Resilience) Case Study Wiki catalogues real-world case studies across sectors — water, energy, transport, digital, and more — and evaluates them against a consistent set of resilience principles. The goal is to make infrastructure resilience knowledge accessible and comparable for researchers, policymakers, engineers, and students.
+The UK Legal Case Study Wiki catalogues pivotal legal decisions across domains — tort, criminal, constitutional, contract, human rights, and public law — and analyses them against a consistent set of core legal principles. The goal is to make case law accessible, comparable, and instructive for law students, legal professionals, researchers, and anyone seeking to understand how UK courts have addressed fundamental legal questions.
+
+This project is a fork of the [DIR Case Study Wiki](https://github.com/visioninglab/DIRwiki), adapted from infrastructure resilience research to UK legal case studies. Upstream improvements to the DIRwiki framework can be merged into this project.
 
 ## Features
 
-- **Structured Case Studies**: Each case study follows a consistent format covering overview, timeline, stakeholders, digitalization, hazards, costs, and resilience assessment
-- **Resilience Framework**: All cases are evaluated against six Principles of Resilient Infrastructure
-- **Comparative Analysis**: Standardized structure enables cross-sector and cross-geography comparison
-- **Educational Resource**: Supports learning from diverse international approaches to infrastructure resilience
-
-## Project Structure
-
-```
-DIRwiki/
-├── index.html              # Homepage with case study listings
-├── about.html              # About page explaining purpose and methodology
-├── principles.html         # Detailed resilience principles reference
-├── singapore-dtss.html     # Case study: Singapore Deep Tunnel Sewerage System
-└── README.md               # This file
-```
-
-## Case Study Structure
-
-Each case study includes:
-
-- **Overview** — Summary of the infrastructure, its scale, and strategic purpose
-- **Timeline & Location** — Key dates, phases, and geographical context
-- **Stakeholders** — Ownership, governance, and parties involved
-- **Digitalisation & Data** — Digital tools, sensors, and data systems
-- **Hazards** — Exogenous and endogenous risks
-- **Cost & Benefit** — Financial scale and value delivered
-- **Resilience Principles Assessment** — Evaluation against the six principles
-- **Futures** — Planned developments and emerging considerations
-
-## Six Principles of Resilient Infrastructure
-
-1. **Accountability** — Clear ownership and long-term governance
-2. **Protected by Design** — Robustness, redundancy, and fail-safe engineering
-3. **Environmentally Integrated** — Working with natural systems and resource efficiency
-4. **Socially Engaged** — Community involvement and equitable outcomes
-5. **Adaptive Management** — Capacity to evolve with changing conditions
-6. **Continual Learning** — Systematic capture and application of lessons
+- **Structured Case Studies**: Each case follows a consistent format covering background, procedural history, parties, legal issues, competing arguments, holding, legal principles assessment, and precedential impact
+- **Legal Principles Framework**: All cases are assessed against six core principles (Rule of Law, Natural Justice, Judicial Precedent, Statutory Interpretation, Proportionality, Public Interest)
+- **Filter & Search**: Filter cases by legal domain, court level, and era; full-text search across all case studies
+- **Glossary**: Searchable A–Z reference of legal terms, Latin phrases, and key concepts with cross-references to relevant cases
 
 ## Getting Started
 
-Simply open `index.html` in a web browser to explore the wiki. No build process or dependencies required.
+Simply open `index.html` in a web browser to explore the wiki. No build process required.
 
-## Current Case Studies
+Alternatively, using Jekyll locally:
 
-- **Singapore Deep Tunnel Sewerage System (DTSS)** — Large-scale underground wastewater management infrastructure
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-More case studies are planned and under development.
+Then navigate to `http://localhost:4000/legalai/`
 
-## Design
+## Case Studies
 
-The wiki uses a clean, accessible design with:
-- Custom CSS styling (no frameworks)
-- Responsive layout for mobile and desktop
-- Typography using Source Serif 4, DM Sans, and JetBrains Mono fonts
-- Consistent color scheme with academic/professional aesthetic
+The wiki currently features landmark UK cases including:
+
+- **Donoghue v Stevenson [1932]** — The neighbour principle and modern negligence law
+- **R v R [1991]** — Abolition of the marital rape exemption
+- **Entick v Carrington [1765]** — Property rights and the limits of executive power
+
+## Core Legal Principles
+
+1. **Rule of Law** — No person is above the law; authority must be exercised lawfully
+2. **Natural Justice** — Fair hearing and freedom from bias
+3. **Judicial Precedent** — Stare decisis; following and departing from prior decisions
+4. **Statutory Interpretation** — Literal, golden, mischief, and purposive approaches
+5. **Proportionality** — Balancing competing interests fairly
+6. **Public Interest** — The role of societal interests in legal outcomes
+
+## Syncing with Upstream (DIRwiki)
+
+This repo is forked from [visioninglab/DIRwiki](https://github.com/visioninglab/DIRwiki). To pull in upstream improvements:
+
+```bash
+git fetch upstream
+git merge upstream/master
+```
+
+Resolve any conflicts in the legal-specific content files.
 
 ## Contributing
 
-Case studies marked as "Planned" are under development. Sections marked with **TO DO** badges indicate areas needing further research.
+We welcome contributions of new UK case studies, additional analysis, corrections, and suggestions. Please [open an issue](https://github.com/visioninglab/legalai/issues) or submit a pull request.
 
-If you're interested in:
-- Contributing a case study
-- Providing additional data for existing entries
-- Suggesting improvements to the framework
+## Disclaimer
 
-Please get in touch or submit a pull request.
+This wiki provides educational information about legal cases and is not a substitute for legal advice. Always consult with a qualified solicitor or barrister for legal matters.
 
 ## License
 
-[Add license information here]
+[Specify appropriate license]
 
 ## Last Updated
 

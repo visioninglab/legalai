@@ -1,47 +1,47 @@
 overview:
-  title: "Overview"
+  title: "Background & Context"
   icon: "info"
   icon_bg: "#e0f2fe"
   icon_color: "#0284c7"
 
-timeline:
-  title: "Timeline & Location"
+procedural-history:
+  title: "Procedural History"
   icon: "calendar"
   icon_bg: "#fef3c7"
   icon_color: "#d97706"
 
-stakeholders:
-  title: "Stakeholders"
-  icon: "landmark"
+parties:
+  title: "Parties & Representation"
+  icon: "users"
   icon_bg: "#ede9fe"
   icon_color: "#7c3aed"
 
-digitalisation:
-  title: "Digitalisation & Data"
-  icon: "monitor"
+legal-issues:
+  title: "Legal Issues"
+  icon: "file-text"
   icon_bg: "#e0e7ff"
   icon_color: "#4f46e5"
 
-hazards:
-  title: "Hazards"
-  icon: "alert-triangle"
+arguments:
+  title: "Competing Arguments"
+  icon: "swords"
   icon_bg: "#fee2e2"
   icon_color: "#dc2626"
 
-cost-benefit:
-  title: "Cost & Benefit"
-  icon: "bar-chart-3"
+holding:
+  title: "Holding & Ruling"
+  icon: "gavel"
   icon_bg: "#d1fae5"
   icon_color: "#059669"
 
 principles:
-  title: "Resilience Principles Assessment"
+  title: "Legal Principles Assessment"
   icon: "shield-check"
   icon_bg: "#f0fdf4"
   icon_color: "#16a34a"
 
-futures:
-  title: "Futures"
+impact:
+  title: "Precedential Impact"
   icon: "sparkles"
   icon_bg: "#fdf4ff"
   icon_color: "#a855f7"

@@ -1,9 +1,9 @@
-title: DIR Case Study Wiki
+title: UK Legal Case Study Wiki
 description: >
-  Exploring resilience through real-world infrastructure case studies
-  assessed against UNDRR Principles and ISO 22372.
+  Exploring UK law through landmark case studies
+  analysed against core legal principles.
 url: "https://visioninglab.github.io"
-baseurl: "/DIRwiki"
+baseurl: "/legalai"
 
 # Collections
 collections:
@@ -28,12 +28,8 @@ kramdown:
 
 # Exclude from build
 exclude:
-  - decrypted/
-  - DIRcasestudies_v1/
-  - DIRcasestudies_v1.zip
   - docs/
   - "*.ps1"
-  - .staticrypt.json
   - Gemfile.lock
   - node_modules/
   - README.md

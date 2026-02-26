@@ -1,5 +1,5 @@
 /* ============================================================
-   DIR Case Study Wiki — Shared JavaScript  (v2)
+   UK Legal Case Study Wiki — Shared JavaScript
    ============================================================ */
 
 (function () {
@@ -75,7 +75,7 @@
   }
 
   /* --- Homepage: multi-dimensional filters + search --- */
-  var activeFilters = { sector: 'all', hazard: 'all', location: 'all' };
+  var activeFilters = { domain: 'all', court: 'all', era: 'all' };
   var searchQuery = '';
 
   function setFilter(dimension, value, btn) {
@@ -89,34 +89,16 @@
   }
   window.setFilter = setFilter;
 
-  function setLocation(loc) {
-    activeFilters.location = (activeFilters.location === loc) ? 'all' : loc;
-    updateMap();
-    applyFilters();
-    updateURL();
-    updateResetBtn();
-  }
-  window.setLocation = setLocation;
-
-  function resetMap() {
-    activeFilters.location = 'all';
-    updateMap();
-    applyFilters();
-    updateURL();
-    updateResetBtn();
-  }
-  window.resetMap = resetMap;
-
   function resetAllFilters() {
-    activeFilters.sector = 'all';
-    activeFilters.hazard = 'all';
-    activeFilters.location = 'all';
+    activeFilters.domain = 'all';
+    activeFilters.court = 'all';
+    activeFilters.era = 'all';
     searchQuery = '';
     var searchInput = document.getElementById('studySearch');
     if (searchInput) searchInput.value = '';
-    activateButton('sectorFilter', 'all');
-    activateButton('hazardFilter', 'all');
-    updateMap();
+    activateButton('domainFilter', 'all');
+    activateButton('courtFilter', 'all');
+    activateButton('eraFilter', 'all');
     applyFilters();
     updateURL();
     updateResetBtn();
@@ -126,52 +108,23 @@
   function updateResetBtn() {
     var btn = document.getElementById('resetFilters');
     if (!btn) return;
-    var hasFilters = activeFilters.sector !== 'all' || activeFilters.hazard !== 'all' || activeFilters.location !== 'all' || searchQuery !== '';
+    var hasFilters = activeFilters.domain !== 'all' || activeFilters.court !== 'all' || activeFilters.era !== 'all' || searchQuery !== '';
     btn.style.display = hasFilters ? '' : 'none';
   }
 
-  function updateMap() {
-    var loc = activeFilters.location;
-    var resetBtn = document.getElementById('mapResetBtn');
-    if (!resetBtn) return;
-    resetBtn.classList.toggle('hidden', loc === 'all');
-
-    document.querySelectorAll('.map-region').forEach(function (region) {
-      var regionLoc = region.dataset.location;
-      region.classList.remove('active', 'dimmed');
-      if (loc !== 'all') {
-        region.classList.add(regionLoc === loc ? 'active' : 'dimmed');
-      }
-    });
-
-    document.querySelectorAll('.map-label, .map-count').forEach(function (el) {
-      el.classList.remove('active');
-    });
-    if (loc !== 'all') {
-      var activeRegion = document.querySelector('.map-region.active');
-      if (activeRegion) {
-        var next = activeRegion.nextElementSibling;
-        while (next && (next.classList.contains('map-label') || next.classList.contains('map-count'))) {
-          next.classList.add('active');
-          next = next.nextElementSibling;
-        }
-      }
-    }
-  }
-
   function applyFilters() {
-    var sector = activeFilters.sector;
-    var hazard = activeFilters.hazard;
-    var location = activeFilters.location;
+    var domain = activeFilters.domain;
+    var court = activeFilters.court;
+    var era = activeFilters.era;
     var query = searchQuery.toLowerCase();
     var visibleCount = 0;
 
     document.querySelectorAll('.study-card').forEach(function (card) {
-      var matchSector = (sector === 'all' || card.dataset.sector === sector);
-      var matchHazard = (hazard === 'all' || (card.dataset.hazard && card.dataset.hazard.split(' ').indexOf(hazard) !== -1));
-      var matchLocation = (location === 'all' || card.dataset.location === location);
+      var matchDomain = (domain === 'all' || card.dataset.domain === domain);
+      var matchCourt = (court === 'all' || card.dataset.court === court);
+      var matchEra = (era === 'all' || card.dataset.era === era);
       var matchSearch = !query || card.textContent.toLowerCase().indexOf(query) !== -1;
-      var visible = matchSector && matchHazard && matchLocation && matchSearch;
+      var visible = matchDomain && matchCourt && matchEra && matchSearch;
       card.style.display = visible ? '' : 'none';
       if (visible) visibleCount++;
     });
@@ -197,24 +150,24 @@
   /* --- URL parameter support (homepage) --- */
   function readURL() {
     var params = new URLSearchParams(window.location.search);
-    var sector = params.get('sector');
-    var hazard = params.get('hazard');
-    var location = params.get('location');
+    var domain = params.get('domain');
+    var court = params.get('court');
+    var era = params.get('era');
 
-    if (sector) {
-      activeFilters.sector = sector;
-      activateButton('sectorFilter', sector);
+    if (domain) {
+      activeFilters.domain = domain;
+      activateButton('domainFilter', domain);
     }
-    if (hazard) {
-      activeFilters.hazard = hazard;
-      activateButton('hazardFilter', hazard);
+    if (court) {
+      activeFilters.court = court;
+      activateButton('courtFilter', court);
     }
-    if (location) {
-      activeFilters.location = location;
-      updateMap();
+    if (era) {
+      activeFilters.era = era;
+      activateButton('eraFilter', era);
     }
 
-    if (sector || hazard || location) {
+    if (domain || court || era) {
       applyFilters();
       updateResetBtn();
     }
@@ -237,9 +190,9 @@
 
   function updateURL() {
     var params = new URLSearchParams();
-    if (activeFilters.sector !== 'all') params.set('sector', activeFilters.sector);
-    if (activeFilters.hazard !== 'all') params.set('hazard', activeFilters.hazard);
-    if (activeFilters.location !== 'all') params.set('location', activeFilters.location);
+    if (activeFilters.domain !== 'all') params.set('domain', activeFilters.domain);
+    if (activeFilters.court !== 'all') params.set('court', activeFilters.court);
+    if (activeFilters.era !== 'all') params.set('era', activeFilters.era);
     var qs = params.toString();
     var url = window.location.pathname + (qs ? '?' + qs : '');
     history.replaceState(null, '', url);
