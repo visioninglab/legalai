@@ -1,16 +1,16 @@
 ---
 layout: default
 title: false
-description: "UK Legal Case Study Wiki - Exploring UK law through landmark case studies analysed against core legal principles."
+description: "UK Water Sector Legal & Decision Intelligence Wiki — Exploring UK water-sector case law analysed against strategic outcomes and themes."
 nav_active: case-studies
-footer_text: "UK Legal Case Study Wiki &bull; Landmark UK Case Law &bull; Last updated February 2026"
+footer_text: "UK Water Sector Legal Wiki &bull; Case Law &bull; Last updated February 2026"
 ---
 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-inner">
-    <h1>Case Studies</h1>
-    <p class="hero-subtitle">Exploring UK law through landmark case studies &mdash; analysed against core legal principles including the <a href="https://www.judiciary.uk/" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px;">rule of law</a>, <a href="https://www.legislation.gov.uk/ukpga/1998/42/contents" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline;text-underline-offset:2px;">Human Rights Act 1998</a>, and the doctrine of judicial precedent.</p>
+    <h1>Case Law</h1>
+    <p class="hero-subtitle">UK water-sector case law and decisions &mdash; analysed against <a href="outcomes.html" style="color:#fff;text-decoration:underline;text-underline-offset:2px;">strategic outcomes</a>, <a href="themes.html" style="color:#fff;text-decoration:underline;text-underline-offset:2px;">themes</a>, and legal principles.</p>
   </div>
 </div>
 
@@ -21,99 +21,70 @@ footer_text: "UK Legal Case Study Wiki &bull; Landmark UK Case Law &bull; Last u
   <div class="overview-stats">
     <div class="overview-stat">
       <i data-lucide="book-open" class="overview-stat-icon"></i>
-      <div class="overview-stat-num">{{ site.case_studies | size }}</div>
-      <div class="overview-stat-label">Case Studies</div>
+      <div class="overview-stat-num" id="statCases">—</div>
+      <div class="overview-stat-label">Cases</div>
+    </div>
+    <div class="overview-stat">
+      <i data-lucide="building-2" class="overview-stat-icon"></i>
+      <div class="overview-stat-num" id="statCompanies">—</div>
+      <div class="overview-stat-label">Companies</div>
     </div>
     <div class="overview-stat">
       <i data-lucide="layers" class="overview-stat-icon"></i>
-      <div class="overview-stat-num">9</div>
-      <div class="overview-stat-label">Legal Domains</div>
-    </div>
-    <div class="overview-stat">
-      <i data-lucide="shield-check" class="overview-stat-icon"></i>
-      <div class="overview-stat-num">6</div>
-      <div class="overview-stat-label">Principles Tracked</div>
+      <div class="overview-stat-num" id="statThemes">—</div>
+      <div class="overview-stat-label">Themes</div>
     </div>
     <div class="overview-stat">
       <i data-lucide="landmark" class="overview-stat-icon"></i>
-      <div class="overview-stat-num">7</div>
-      <div class="overview-stat-label">Courts Represented</div>
+      <div class="overview-stat-num" id="statCourts">—</div>
+      <div class="overview-stat-label">Courts</div>
     </div>
   </div>
 
   <!-- SEARCH & FILTERS -->
   <div class="search-bar">
-    <input type="text" id="studySearch" placeholder="Search case studies&hellip;" aria-label="Search case studies">
-    <button class="reset-filters-btn" id="resetFilters" onclick="resetAllFilters()" style="display:none;">Reset all filters</button>
+    <input type="text" id="studySearch" placeholder="Search cases&hellip;" aria-label="Search cases">
+    <button class="reset-filters-btn" id="resetFilters" style="display:none;">Reset all filters</button>
   </div>
 
-  <div class="filter-group" id="domainFilter">
-    <label>Legal Domain:</label>
-    <button class="filter-btn active" onclick="setFilter('domain','all',this)">All</button>
-    <button class="filter-btn" onclick="setFilter('domain','tort',this)">Tort</button>
-    <button class="filter-btn" onclick="setFilter('domain','criminal',this)">Criminal</button>
-    <button class="filter-btn" onclick="setFilter('domain','constitutional',this)">Constitutional</button>
-    <button class="filter-btn" onclick="setFilter('domain','contract',this)">Contract</button>
-    <button class="filter-btn" onclick="setFilter('domain','human-rights',this)">Human Rights</button>
-    <button class="filter-btn" onclick="setFilter('domain','public',this)">Public Law</button>
-    <button class="filter-btn" onclick="setFilter('domain','regulatory',this)">Regulatory</button>
-    <button class="filter-btn" onclick="setFilter('domain','competition',this)">Competition</button>
-    <button class="filter-btn" onclick="setFilter('domain','environmental',this)">Environmental</button>
+  <div class="filter-group" id="outcomeFilter">
+    <label>Outcome:</label>
+    <button class="filter-btn active" data-filter="outcome" data-value="all">All</button>
+    <!-- populated by JS -->
+  </div>
+  <div class="filter-group" id="themeFilter">
+    <label>Theme:</label>
+    <button class="filter-btn active" data-filter="theme" data-value="all">All</button>
+    <!-- populated by JS -->
   </div>
   <div class="filter-group" id="courtFilter">
     <label>Court:</label>
-    <button class="filter-btn active" onclick="setFilter('court','all',this)">All</button>
-    <button class="filter-btn" onclick="setFilter('court','supreme-court',this)">Supreme Court / House of Lords</button>
-    <button class="filter-btn" onclick="setFilter('court','court-of-appeal',this)">Court of Appeal</button>
-    <button class="filter-btn" onclick="setFilter('court','high-court',this)">High Court</button>
-    <button class="filter-btn" onclick="setFilter('court','cat',this)">Competition Appeal Tribunal</button>
-    <button class="filter-btn" onclick="setFilter('court','criminal-court',this)">Criminal Courts</button>
-    <button class="filter-btn" onclick="setFilter('court','privy-council',this)">Privy Council</button>
+    <button class="filter-btn active" data-filter="court" data-value="all">All</button>
+    <!-- populated by JS -->
   </div>
   <div class="filter-group" id="eraFilter">
     <label>Era:</label>
-    <button class="filter-btn active" onclick="setFilter('era','all',this)">All</button>
-    <button class="filter-btn" onclick="setFilter('era','pre-1900',this)">Pre-1900</button>
-    <button class="filter-btn" onclick="setFilter('era','1900-1960',this)">1900&ndash;1960</button>
-    <button class="filter-btn" onclick="setFilter('era','1960-2000',this)">1960&ndash;2000</button>
-    <button class="filter-btn" onclick="setFilter('era','2000-present',this)">2000&ndash;Present</button>
+    <button class="filter-btn active" data-filter="era" data-value="all">All</button>
+    <button class="filter-btn" data-filter="era" data-value="pre-1900">Pre-1900</button>
+    <button class="filter-btn" data-filter="era" data-value="1900-1960">1900&ndash;1960</button>
+    <button class="filter-btn" data-filter="era" data-value="1960-2000">1960&ndash;2000</button>
+    <button class="filter-btn" data-filter="era" data-value="2000-present">2000&ndash;Present</button>
+  </div>
+  <div class="filter-group" id="companyFilter">
+    <label>Company:</label>
+    <button class="filter-btn active" data-filter="company" data-value="all">All</button>
+    <!-- populated by JS -->
   </div>
 
-  <!-- CASE STUDY CARDS -->
+  <!-- CASE CARDS -->
   <div class="studies-grid" id="studiesGrid">
-    {% assign studies = site.case_studies | sort: "slug" %}
-    {% for study in studies %}
-    <a href="{{ study.url | relative_url }}" class="study-card" data-domain="{{ study.card.filters.domain }}" data-court="{{ study.card.filters.court }}" data-era="{{ study.card.filters.era }}">
-      <div class="study-card-banner" style="background: {{ study.card.banner_gradient }};"></div>
-      <div class="study-card-body">
-        <div class="study-card-category">{{ study.card.category }}</div>
-        <div class="study-card-title">{{ study.card.short_title }}</div>
-        <div class="study-card-desc">{{ study.card.short_desc }}</div>
-        <div class="study-card-tags">
-          {% for tag in study.card.tags %}
-          <span class="study-card-tag">{{ tag }}</span>
-          {% endfor %}
-          {% if study.status == "draft" %}
-          <span class="study-card-tag" style="background:#fef3c7;color:#92400e;">Draft</span>
-          {% endif %}
-        </div>
-      </div>
-      <div class="study-card-footer">
-        <span>{{ study.card.footer_text }}</span>
-        {% if study.status == "draft" %}
-        <span class="status"><span class="status-dot draft"></span> Draft</span>
-        {% else %}
-        <span class="status"><span class="status-dot active"></span> Published</span>
-        {% endif %}
-      </div>
-    </a>
-    {% endfor %}
-
-    <!-- No Results -->
-    <div class="no-results" id="noResults">
-      <h3>No matching case studies</h3>
-      <p>Try adjusting your filters to see more results.</p>
-    </div>
-
+    <!-- rendered by JS from cases.json -->
   </div>
+
+  <!-- No Results -->
+  <div class="no-results" id="noResults" style="display:none;">
+    <h3>No matching cases</h3>
+    <p>Try adjusting your filters to see more results.</p>
+  </div>
+
 </div>

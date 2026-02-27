@@ -1,25 +1,26 @@
-# UK Legal Case Study Wiki
+# UK Water Sector Legal & Decision Intelligence Wiki
 
-A reference resource for studying landmark UK legal cases, analysed against core legal principles.
+A reference resource cataloguing UK water-sector case law, analysed against strategic outcomes and themes.
 
 ## Overview
 
-The UK Legal Case Study Wiki catalogues pivotal legal decisions across domains — tort, criminal, constitutional, contract, human rights, and public law — and analyses them against a consistent set of core legal principles. The goal is to make case law accessible, comparable, and instructive for law students, legal professionals, researchers, and anyone seeking to understand how UK courts have addressed fundamental legal questions.
+This wiki catalogues case law relevant to the regulated water and wastewater industry in England and Wales. Cases are analysed against 12 strategic outcomes drawn from government policy and the regulatory framework, and grouped into 6 thematic areas covering the key legal domains affecting the sector.
 
-This project is a fork of the [DIR Case Study Wiki](https://github.com/visioninglab/DIRwiki), adapted from infrastructure resilience research to UK legal case studies. Upstream improvements to the DIRwiki framework can be merged into this project.
+This project is a fork of the [DIR Case Study Wiki](https://github.com/visioninglab/DIRwiki), adapted from infrastructure resilience research to water-sector legal decision intelligence. Upstream improvements to the DIRwiki framework can be merged into this project.
 
 ## Features
 
-- **Structured Case Studies**: Each case follows a consistent format covering background, procedural history, parties, legal issues, competing arguments, holding, legal principles assessment, and precedential impact
-- **Legal Principles Framework**: All cases are assessed against six core principles (Rule of Law, Natural Justice, Judicial Precedent, Statutory Interpretation, Proportionality, Public Interest)
-- **Filter & Search**: Filter cases by legal domain, court level, and era; full-text search across all case studies
-- **Glossary**: Searchable A–Z reference of legal terms, Latin phrases, and key concepts with cross-references to relevant cases
+- **Data-driven architecture**: Cases, outcomes, and themes stored as JSON, rendered client-side with vanilla JS
+- **Multi-dimensional filtering**: Filter cases by strategic outcome, theme, court, era, and water company
+- **Strategic Outcomes**: 12 outcomes linking case law to water-sector policy goals
+- **Themes**: 6 thematic areas grouping cases by subject matter
+- **Ontology tagging**: Structured metadata (assets, processes, hazards, impacts, governance, legal basis)
+- **Full case studies**: Detailed pages with background, legal issues, holdings, and decision-maker takeaways
+- **Glossary**: Water + legal terms reference
 
 ## Getting Started
 
-Simply open `index.html` in a web browser to explore the wiki. No build process required.
-
-Alternatively, using Jekyll locally:
+Using Jekyll locally:
 
 ```bash
 bundle install
@@ -28,22 +29,26 @@ bundle exec jekyll serve
 
 Then navigate to `http://localhost:4000/legalai/`
 
-## Case Studies
+## Data Structure
 
-The wiki currently features landmark UK cases including:
+- `/data/cases.json` — 15 cases with structured metadata
+- `/data/outcomes.json` — 12 strategic outcomes with source references
+- `/data/themes.json` — 6 thematic areas
 
-- **Donoghue v Stevenson [1932]** — The neighbour principle and modern negligence law
-- **R v R [1991]** — Abolition of the marital rape exemption
-- **Entick v Carrington [1765]** — Property rights and the limits of executive power
+## Strategic Outcomes
 
-## Core Legal Principles
-
-1. **Rule of Law** — No person is above the law; authority must be exercised lawfully
-2. **Natural Justice** — Fair hearing and freedom from bias
-3. **Judicial Precedent** — Stare decisis; following and departing from prior decisions
-4. **Statutory Interpretation** — Literal, golden, mischief, and purposive approaches
-5. **Proportionality** — Balancing competing interests fairly
-6. **Public Interest** — The role of societal interests in legal outcomes
+1. Resilient water supply for people and economy
+2. Clean rivers, seas and groundwater
+3. Storm overflows only operate as intended
+4. Transparent, comparable data and assurance
+5. Fair returns for customers and communities
+6. Affordable bills and value for money
+7. Long-term infrastructure investment
+8. Strong governance and accountability
+9. Environmental compliance and stewardship
+10. Competition and innovation in the sector
+11. Climate resilience and adaptation
+12. Public health and safety
 
 ## Syncing with Upstream (DIRwiki)
 
@@ -54,19 +59,13 @@ git fetch upstream
 git merge upstream/master
 ```
 
-Resolve any conflicts in the legal-specific content files.
-
 ## Contributing
 
-We welcome contributions of new UK case studies, additional analysis, corrections, and suggestions. Please [open an issue](https://github.com/visioninglab/legalai/issues) or submit a pull request.
+We welcome contributions of case data, additional analysis, corrections, and suggestions. Please [open an issue](https://github.com/visioninglab/legalai/issues) or submit a pull request.
 
 ## Disclaimer
 
 This wiki provides educational information about legal cases and is not a substitute for legal advice. Always consult with a qualified solicitor or barrister for legal matters.
-
-## License
-
-[Specify appropriate license]
 
 ## Last Updated
 

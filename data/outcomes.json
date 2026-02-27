@@ -1,0 +1,120 @@
+[
+  {
+    "id": "O1",
+    "name": "Resilient water supply for people and economy",
+    "description": "Secure long-term supply despite drought, climate change, and population growth; demand reduction, leakage reduction, and resilient resources planning.",
+    "success_signals": ["Reduced leakage", "Increased supply resilience", "Robust WRMP delivery"],
+    "sources": [
+      {"title": "A new vision for water (White Paper)", "url": "https://www.gov.uk/government/publications/a-new-vision-for-water-white-paper/a-new-vision-for-water"}
+    ]
+  },
+  {
+    "id": "O2",
+    "name": "Clean rivers, seas and groundwater",
+    "description": "Eliminate harmful pollution from sewage, agriculture, and industry; achieve good ecological status in water bodies; protect biodiversity and ecosystems.",
+    "success_signals": ["Improved river water quality", "Reduced pollution incidents", "Good ecological status"],
+    "sources": [
+      {"title": "Plan for Water (Defra)", "url": "https://www.gov.uk/government/publications/plan-for-water-our-integrated-plan-for-delivering-clean-and-plentiful-water"},
+      {"title": "25 Year Environment Plan", "url": "https://www.gov.uk/government/publications/25-year-environment-plan"}
+    ]
+  },
+  {
+    "id": "O3",
+    "name": "Storm overflows only operate as intended",
+    "description": "Reduce the frequency and environmental impact of storm overflow discharges; ensure overflows operate only during genuinely exceptional rainfall events and not as a routine discharge mechanism.",
+    "success_signals": ["Reduced spill frequency", "Event duration monitoring", "Infrastructure upgrades"],
+    "sources": [
+      {"title": "Storm Overflows Discharge Reduction Plan", "url": "https://www.gov.uk/government/publications/storm-overflows-discharge-reduction-plan"},
+      {"title": "Environment Act 2021 — storm overflow duties", "url": "https://www.legislation.gov.uk/ukpga/2021/30/contents/enacted"}
+    ]
+  },
+  {
+    "id": "O4",
+    "name": "Transparent, comparable data and assurance",
+    "description": "Ensure water companies provide accurate, timely, and comparable data on environmental performance, service delivery, and financial management; strengthen assurance and audit frameworks.",
+    "success_signals": ["Published EDM data", "Annual performance reports", "Independent assurance"],
+    "sources": [
+      {"title": "Ofwat — Monitoring financial resilience", "url": "https://www.ofwat.gov.uk/regulated-companies/resilience/"},
+      {"title": "Environmental Information Regulations 2004", "url": "https://www.legislation.gov.uk/uksi/2004/3391/contents/made"}
+    ]
+  },
+  {
+    "id": "O5",
+    "name": "Fair returns for customers and communities",
+    "description": "Ensure customers receive fair value for the charges they pay; dividends and executive remuneration are justified by performance; communities see tangible improvements in service and environmental quality.",
+    "success_signals": ["Fair dividend policies", "Performance-linked pay", "Customer satisfaction"],
+    "sources": [
+      {"title": "Ofwat — Putting customers first", "url": "https://www.ofwat.gov.uk/regulated-companies/company-obligations/customer-experience/"}
+    ]
+  },
+  {
+    "id": "O6",
+    "name": "Affordable bills and value for money",
+    "description": "Keep water and sewerage bills affordable, particularly for vulnerable customers; ensure efficient investment so that bills reflect good value for money.",
+    "success_signals": ["Affordability support schemes", "Efficient cost delivery", "Value-for-money assessments"],
+    "sources": [
+      {"title": "Ofwat — Affordability", "url": "https://www.ofwat.gov.uk/households/customer-assistance/"},
+      {"title": "Consumer Council for Water", "url": "https://www.ccwater.org.uk/"}
+    ]
+  },
+  {
+    "id": "O7",
+    "name": "Long-term infrastructure investment",
+    "description": "Deliver sustained, well-planned investment in water and wastewater infrastructure; address historic underinvestment; build capacity to meet future demand and environmental standards.",
+    "success_signals": ["Capital programme delivery", "Asset health improvements", "Long-term planning"],
+    "sources": [
+      {"title": "Ofwat — Price reviews", "url": "https://www.ofwat.gov.uk/regulated-companies/price-review/"},
+      {"title": "Water Industry Strategic Environmental Requirements (WISER)", "url": "https://www.gov.uk/government/publications/developing-the-environmental-resilience-and-flood-risk-strategic-policy-statement"}
+    ]
+  },
+  {
+    "id": "O8",
+    "name": "Strong governance and accountability",
+    "description": "Ensure water companies and regulators operate with robust governance, transparency, and accountability; boards take responsibility for performance; regulatory frameworks are effective and enforced.",
+    "success_signals": ["Board leadership standards", "Regulatory enforcement", "Governance code compliance"],
+    "sources": [
+      {"title": "Ofwat — Board leadership, transparency and governance principles", "url": "https://www.ofwat.gov.uk/regulated-companies/company-obligations/board-leadership-transparency-and-governance-principles/"},
+      {"title": "Water (Special Measures) Act 2025", "url": "https://www.legislation.gov.uk/ukpga/2025/4/contents/enacted"}
+    ]
+  },
+  {
+    "id": "O9",
+    "name": "Environmental compliance and stewardship",
+    "description": "Achieve full compliance with environmental permits and regulations; protect and enhance the natural environment; promote biodiversity net gain and responsible stewardship of water resources.",
+    "success_signals": ["Permit compliance rates", "Pollution incident reduction", "Biodiversity outcomes"],
+    "sources": [
+      {"title": "Environment Agency — Water and sewerage company performance", "url": "https://www.gov.uk/government/publications/water-and-sewerage-companies-in-england-environmental-performance-report"},
+      {"title": "Environment Act 2021", "url": "https://www.legislation.gov.uk/ukpga/2021/30/contents/enacted"}
+    ]
+  },
+  {
+    "id": "O10",
+    "name": "Competition and innovation in the sector",
+    "description": "Foster competitive markets where appropriate (business retail, new appointments, common carriage); encourage innovation in technology, service delivery, and environmental solutions.",
+    "success_signals": ["Market opening", "New entrants", "Innovation adoption"],
+    "sources": [
+      {"title": "Ofwat — Promoting competition", "url": "https://www.ofwat.gov.uk/regulated-companies/markets/"},
+      {"title": "Water Act 2014 — market reform", "url": "https://www.legislation.gov.uk/ukpga/2014/21/contents/enacted"}
+    ]
+  },
+  {
+    "id": "O11",
+    "name": "Climate resilience and adaptation",
+    "description": "Adapt water infrastructure and services to withstand the effects of climate change; manage flood risk; ensure drought resilience; integrate nature-based solutions.",
+    "success_signals": ["Climate adaptation plans", "Flood resilience", "Nature-based solutions"],
+    "sources": [
+      {"title": "Climate Change Committee — UK adaptation", "url": "https://www.theccc.org.uk/publication/progress-in-adapting-to-climate-change-2023-report-to-parliament/"},
+      {"title": "National Framework for Water Resources", "url": "https://www.gov.uk/government/publications/meeting-our-future-water-needs-a-national-framework-for-water-resources"}
+    ]
+  },
+  {
+    "id": "O12",
+    "name": "Public health and safety",
+    "description": "Ensure safe drinking water that meets all quality standards; protect public health from waterborne hazards; maintain service continuity during emergencies.",
+    "success_signals": ["DWI compliance", "Drinking water quality", "Emergency preparedness"],
+    "sources": [
+      {"title": "Drinking Water Inspectorate", "url": "https://www.dwi.gov.uk/"},
+      {"title": "Water Supply (Water Quality) Regulations 2016", "url": "https://www.legislation.gov.uk/uksi/2016/614/contents/made"}
+    ]
+  }
+]

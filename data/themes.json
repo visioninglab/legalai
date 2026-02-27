@@ -1,0 +1,32 @@
+[
+  {
+    "id": "T1",
+    "name": "Sewage discharges & pollution",
+    "description": "Storm overflows, outfalls, nuisance and trespass claims, permit breaches, and water pollution from sewage discharges into rivers, seas, and waterways."
+  },
+  {
+    "id": "T2",
+    "name": "Sewer flooding & drainage",
+    "description": "Sewerage capacity duties, sewer flooding of private property, culvert and watercourse classification disputes, and the statutory scheme for drainage remedies."
+  },
+  {
+    "id": "T3",
+    "name": "Economic regulation & competition",
+    "description": "Ofwat price review decisions, Competition Appeal Tribunal cases, access pricing, market opening, utilities procurement, and customer charging disputes."
+  },
+  {
+    "id": "T4",
+    "name": "Disclosure, transparency & data",
+    "description": "Environmental Information Regulations, monitoring and reporting obligations, data disclosure disputes, and transparency in water company operations."
+  },
+  {
+    "id": "T5",
+    "name": "Enforcement & sentencing",
+    "description": "Environment Agency prosecutions, criminal liability for pollution, regulatory fines, deterrence, and the enforcement end of water sector regulation."
+  },
+  {
+    "id": "T6",
+    "name": "Developer connections & infrastructure",
+    "description": "Section 106 WIA connection rights, capacity refusals, pipe-laying on private land, wayleaves, easements, and construction disputes in water infrastructure delivery."
+  }
+]

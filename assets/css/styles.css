@@ -1,5 +1,5 @@
 /* ============================================================
-   DIR Case Study Wiki — Shared Stylesheet
+   UK Water Sector Legal Wiki — Shared Stylesheet
    ============================================================ */
 
 /* === DESIGN TOKENS (Steadfast Theme) === */
@@ -2204,4 +2204,400 @@ body {
   .assess-score-btn { border: 1px solid #ccc; }
   .assess-score-btn.active { background: #c8962d !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .diag-maturity-card { background: #1e2330 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ============================================================
+   OUTCOMES PAGE
+   ============================================================ */
+.outcomes-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.outcomes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  position: sticky;
+  top: 80px;
+}
+.outcome-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+  border-radius: 8px;
+  text-align: left;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.outcome-list-item:hover { background: rgba(0,101,189,0.06); }
+.outcome-list-item.active {
+  background: #0065bd;
+  color: #fff;
+  font-weight: 600;
+}
+.outcome-list-id {
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 26px;
+  text-align: center;
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+.outcome-list-item.active .outcome-list-id { opacity: 1; }
+
+.outcomes-detail {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  min-height: 300px;
+}
+.outcomes-detail h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+.outcomes-detail h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.outcomes-detail p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.outcome-signals {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: #f0fdf4;
+  border-radius: 8px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #065f46;
+}
+.outcome-signals strong { color: #047857; }
+.outcome-sources {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.outcome-sources li a {
+  font-size: 13.5px;
+  color: #0065bd;
+  text-decoration: none;
+}
+.outcome-sources li a:hover { text-decoration: underline; }
+.outcome-cases {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.outcome-case-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  background: var(--paper);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+.outcome-case-link:hover {
+  border-color: var(--border);
+  box-shadow: var(--card-shadow);
+}
+.outcome-case-link strong { font-size: 14px; }
+.outcome-case-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .outcomes-layout {
+    grid-template-columns: 1fr;
+  }
+  .outcomes-list {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .outcome-list-item {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+/* ============================================================
+   THEMES PAGE
+   ============================================================ */
+.themes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+.theme-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+  transition: box-shadow 0.15s;
+}
+.theme-card:hover { box-shadow: var(--card-hover-shadow); }
+.theme-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0.75rem;
+}
+.theme-card-id {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: #0065bd;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+.theme-card-header h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+}
+.theme-card p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+.theme-card-outcomes {
+  margin-bottom: 1rem;
+  font-size: 13px;
+}
+.theme-card-cases {
+  font-size: 13px;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+.theme-case-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 0.5rem;
+}
+.theme-case-link {
+  display: block;
+  padding: 8px 12px;
+  background: var(--paper);
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+.theme-case-link:hover {
+  border-color: var(--border);
+  background: #fff;
+}
+.theme-case-link .muted { font-size: 12px; }
+
+/* ============================================================
+   TAG VARIANTS (outcome + theme pills)
+   ============================================================ */
+.outcome-tag {
+  background: #dbeafe !important;
+  color: #1e40af !important;
+}
+.theme-tag {
+  background: #e0e7ff !important;
+  color: #3730a3 !important;
+}
+
+/* ============================================================
+   CASE DETAIL PAGE (querystring-based)
+   ============================================================ */
+.case-hero {
+  padding: 3rem 2rem 2.5rem;
+  color: #fff;
+}
+.case-hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+.case-hero-breadcrumb {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+.case-hero-breadcrumb a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.case-hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+.case-hero-citation {
+  font-size: 14px;
+  opacity: 0.85;
+  font-weight: 500;
+}
+.case-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2rem 3rem;
+}
+.case-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.case-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.case-stat strong {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.case-stat span {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.case-section {
+  margin-bottom: 2rem;
+}
+.case-section h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+.case-section p {
+  font-size: 14.5px;
+  line-height: 1.75;
+}
+.case-section ul {
+  margin: 0.5rem 0 0 1.25rem;
+  padding: 0;
+}
+.case-section li {
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+/* --- Ontology tags --- */
+.ontology-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.ontology-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ontology-group strong {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.ontology-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 100px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+}
+.ontology-tag.asset { background: #dbeafe; color: #1e40af; }
+.ontology-tag.process { background: #d1fae5; color: #065f46; }
+.ontology-tag.hazard { background: #fee2e2; color: #991b1b; }
+.ontology-tag.impact { background: #fef3c7; color: #92400e; }
+.ontology-tag.governance { background: #ede9fe; color: #5b21b6; }
+.ontology-tag.legal { background: #e0e7ff; color: #3730a3; }
+
+/* Source link */
+.source-link {
+  display: inline-block;
+  font-size: 13.5px;
+  color: #0065bd;
+  text-decoration: none;
+  word-break: break-all;
+}
+.source-link:hover { text-decoration: underline; }
+.source-type {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+.full-study-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #0065bd;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.full-study-link:hover { background: #004c8c; }
+
+.muted { color: var(--muted); }
+
+@media (max-width: 600px) {
+  .case-hero { padding: 2rem 1rem 1.5rem; }
+  .case-hero h1 { font-size: 1.4rem; }
+  .case-content { padding: 0 1rem 2rem; }
+  .ontology-grid { grid-template-columns: 1fr; }
+  .case-stats-bar { gap: 1rem; }
 }

@@ -1,12 +1,17 @@
-- label: "Case Studies"
+- label: "Case Law"
   url: "/index.html"
   icon: "book-open"
   id: "case-studies"
 
-- label: "Legal Principles"
-  url: "/principles.html"
-  icon: "scale"
-  id: "principles"
+- label: "Outcomes"
+  url: "/outcomes.html"
+  icon: "target"
+  id: "outcomes"
+
+- label: "Themes"
+  url: "/themes.html"
+  icon: "layers"
+  id: "themes"
 
 - label: "Glossary"
   url: "/glossary.html"
